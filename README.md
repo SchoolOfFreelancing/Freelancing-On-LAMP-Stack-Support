@@ -9,10 +9,8 @@ The LAMP stack—comprising Linux, Apache, MySQL, and PHP/Perl/Python—is a wid
 
 This Freelancing on LAMP Stack Engineering training is expertly crafted to provide you with the essential skills and in-depth knowledge required to thrive in the high-demand field of freelance web development.
 
-## Guaranteed Minimum Income (GMI) Based On Two Conditions
-1) You need to purchase the necessary bids/connects on the freelance marketplace to apply jobs.
-2) Need to attend all training regularly and don't leave training due to personal issue or any technical glitches.
-
+## Freelance Outcomes
+Employment, clients, projects, and earnings are not guaranteed. Training focuses on practical skills and portfolio development.
 
 ## Features 
 
